@@ -15,8 +15,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="17" />
-    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+    <option name="cachedIndexableFilesCount" value="30" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -34,61 +33,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000063712152056" />
-      <entry key="MS500" value="1.091378590525002" />
-      <entry key="S2" value="1.5498477328161355" />
-      <entry key="S5" value="1.8070623090448756" />
-      <entry key="S10" value="2.1032595645543672" />
-      <entry key="S30" value="3.793493439876589" />
-      <entry key="S60" value="5.6500485916029035" />
-      <entry key="M2" value="7.400154568957791" />
-      <entry key="M5" value="13.464503307750212" />
-      <entry key="M10" value="36.07560783795518" />
-      <entry key="M15" value="62.73847025952424" />
-      <entry key="M30" value="132.93949670063856" />
-      <entry key="H1" value="220.5674944945956" />
-      <entry key="H2" value="299.7174362572229" />
-      <entry key="H4" value="355.4268274913447" />
-      <entry key="D1" value="413.74809921539975" />
-      <entry key="W1" value="425.0710631900572" />
+      <entry key="MS100" value="1.0000183991672926" />
+      <entry key="MS500" value="1.1129690908438858" />
+      <entry key="S2" value="1.579748867058719" />
+      <entry key="S5" value="1.8042915556890031" />
+      <entry key="S10" value="1.917570634836451" />
+      <entry key="S30" value="2.6577740410714736" />
+      <entry key="S60" value="5.275333952723269" />
+      <entry key="M2" value="14.939981301708611" />
+      <entry key="M5" value="50.90288046099822" />
+      <entry key="M10" value="96.70820416240906" />
+      <entry key="M15" value="129.87791724761578" />
+      <entry key="M30" value="198.37969657848043" />
+      <entry key="H1" value="299.0940893386754" />
+      <entry key="H2" value="468.26921594923044" />
+      <entry key="H4" value="679.6119769273248" />
+      <entry key="D1" value="1029.8929977672508" />
+      <entry key="W1" value="1117.3812669394317" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.4413472923874E-227" />
-      <entry key="MS500" value="4.759111860861885E-46" />
-      <entry key="S2" value="4.670694674755268E-12" />
-      <entry key="S5" value="2.9359766094025946E-5" />
-      <entry key="S10" value="0.005418465289547027" />
-      <entry key="S30" value="0.17564081026987788" />
-      <entry key="S60" value="0.41910363272563345" />
-      <entry key="M2" value="0.6547863135430452" />
-      <entry key="M5" value="1.398664161563385" />
-      <entry key="M10" value="3.4725217210536097" />
-      <entry key="M15" value="5.312147474393645" />
-      <entry key="M30" value="9.139737812187212" />
-      <entry key="H1" value="13.636890933852328" />
-      <entry key="H2" value="17.864135812131483" />
-      <entry key="H4" value="20.942630091926713" />
-      <entry key="D1" value="24.241191678509807" />
-      <entry key="W1" value="24.8893516354186" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.3168525737088893E-103" />
+      <entry key="S5" value="7.053686879430149E-42" />
+      <entry key="S10" value="2.7948845760095865E-21" />
+      <entry key="S30" value="2.428159304701238E-7" />
+      <entry key="S60" value="9.719924959361031E-4" />
+      <entry key="M2" value="0.06843552180515773" />
+      <entry key="M5" value="1.1198062553390784" />
+      <entry key="M10" value="3.7102329599987396" />
+      <entry key="M15" value="6.481803336565711" />
+      <entry key="M30" value="14.340227791596892" />
+      <entry key="H1" value="25.231040571696216" />
+      <entry key="H2" value="37.828626981095596" />
+      <entry key="H4" value="50.47125405458207" />
+      <entry key="D1" value="69.5489002600141" />
+      <entry key="W1" value="74.17693923573877" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.01059848580187309" />
-      <entry key="MS500" value="0.42981641319686437" />
-      <entry key="S2" value="1.2022337660000724" />
-      <entry key="S5" value="1.6281183869445917" />
-      <entry key="S10" value="2.0019615428417454" />
-      <entry key="S30" value="3.8578411787693643" />
-      <entry key="S60" value="5.94334045434261" />
-      <entry key="M2" value="7.953378934638246" />
-      <entry key="M5" value="14.800783766159089" />
-      <entry key="M10" value="39.49660247780153" />
-      <entry key="M15" value="68.00229043740126" />
-      <entry key="M30" value="142.03701462276308" />
-      <entry key="H1" value="234.17152521634057" />
-      <entry key="H2" value="317.5596849954489" />
-      <entry key="H4" value="376.3565756542521" />
-      <entry key="D1" value="437.9868048028767" />
-      <entry key="W1" value="449.96005026126824" />
+      <entry key="MS100" value="2.7662711251840983E-5" />
+      <entry key="MS500" value="0.21052569700911494" />
+      <entry key="S2" value="1.1384469878460464" />
+      <entry key="S5" value="1.5964995939574282" />
+      <entry key="S10" value="1.8056745803885683" />
+      <entry key="S30" value="2.6025789568190265" />
+      <entry key="S60" value="5.231020778466275" />
+      <entry key="M2" value="14.963538243323868" />
+      <entry key="M5" value="51.97013893510776" />
+      <entry key="M10" value="100.36354804906594" />
+      <entry key="M15" value="136.30432431654773" />
+      <entry key="M30" value="212.66603768718193" />
+      <entry key="H1" value="324.2783413500628" />
+      <entry key="H2" value="506.0605054006795" />
+      <entry key="H4" value="730.0566708677721" />
+      <entry key="D1" value="1099.4353838059071" />
+      <entry key="W1" value="1191.557202195296" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -103,15 +102,27 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Digits.executor": "Run",
     "Python.Division.executor": "Run",
     "Python.Extra8.executor": "Run",
     "Python.GraphicsTest.executor": "Run",
+    "Python.Greeting.executor": "Run",
     "Python.HalfofEvens.executor": "Run",
+    "Python.MaximumInList.executor": "Run",
     "Python.Monogram.executor": "Run",
+    "Python.TestingStrings.executor": "Run",
+    "Python.WeDo2.executor": "Run",
     "Python.Wedo1.executor": "Run",
     "Python.Wedo4.executor": "Run",
+    "Python.Wedo5.executor": "Run",
+    "Python.YouDo20.executor": "Run",
+    "Python.YouDo6.executor": "Run",
+    "Python.YouDo9.executor": "Run",
     "Python.randomNums.executor": "Run",
     "Python.testing.executor": "Run",
+    "Python.weDo3.executor": "Run",
+    "Python.wedo4.executor": "Run",
+    "Python.youDo7.executor": "Run",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -127,8 +138,8 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="Python.Wedo1">
-    <configuration name="Division" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python.Greeting">
+    <configuration name="Greeting" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="CS2627" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -137,14 +148,14 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Unit1" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Unit3" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Unit1/Division.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Unit3/Greeting.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -153,57 +164,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="GraphicsTest" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="CS2627" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Unit1" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Unit1/GraphicsTest.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="HalfofEvens" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="CS2627" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Unit1" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Unit1/HalfofEvens.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="Wedo1" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="MaximumInList" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="CS2627" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -219,7 +180,7 @@
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Unit2/Wedo1.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Unit2/MaximumInList.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -228,7 +189,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="randomNums" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="Wedo5" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="CS2627" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -237,14 +198,64 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Unit1" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Unit2" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Unit1/randomNums.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Unit2/Wedo5.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="YouDo20" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="CS2627" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Unit2" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Unit2/YouDo20.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="weDo3" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="CS2627" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Unit2" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Unit2/weDo3.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -255,19 +266,19 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.Wedo1" />
-        <item itemvalue="Python.GraphicsTest" />
-        <item itemvalue="Python.randomNums" />
-        <item itemvalue="Python.Division" />
-        <item itemvalue="Python.HalfofEvens" />
+        <item itemvalue="Python.Greeting" />
+        <item itemvalue="Python.weDo3" />
+        <item itemvalue="Python.MaximumInList" />
+        <item itemvalue="Python.YouDo20" />
+        <item itemvalue="Python.Wedo5" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-PY-261.27258.51" />
-        <option value="bundled-python-sdk-84eaadda3698-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.27258.51" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-PY-261.27258.133" />
+        <option value="bundled-python-sdk-4b552f920794-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.27258.133" />
       </set>
     </attachedChunks>
   </component>
@@ -288,6 +299,17 @@
       <workItem from="1790854183777" duration="2204000" />
       <workItem from="1793045026333" duration="361000" />
       <workItem from="1793263498658" duration="2479000" />
+      <workItem from="1793362837095" duration="3826000" />
+      <workItem from="1793691967670" duration="211000" />
+      <workItem from="1793704764321" duration="3484000" />
+      <workItem from="1793866403048" duration="2817000" />
+      <workItem from="1793957833146" duration="2135000" />
+      <workItem from="1794310898731" duration="2973000" />
+      <workItem from="1794342635642" duration="626000" />
+      <workItem from="1794344730125" duration="85000" />
+      <workItem from="1794471958281" duration="3238000" />
+      <workItem from="1796122524669" duration="1349000" />
+      <workItem from="1796734450810" duration="1967000" />
     </task>
     <servers />
   </component>
@@ -311,14 +333,26 @@
     </breakpoint-manager>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/CS2627$Monogram.coverage" NAME="Monogram Coverage Results" MODIFIED="1790250963456" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit1" />
+    <SUITE FILE_PATH="coverage/CS2627$wedo4.coverage" NAME="wedo4 Coverage Results" MODIFIED="1793866896485" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit2" />
+    <SUITE FILE_PATH="coverage/CS2627$WeDo2.coverage" NAME="WeDo2 Coverage Results" MODIFIED="1793365163924" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit2" />
+    <SUITE FILE_PATH="coverage/CS2627$youDo7.coverage" NAME="youDo7 Coverage Results" MODIFIED="1793706225021" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit2" />
+    <SUITE FILE_PATH="coverage/CS2627$weDo3.coverage" NAME="weDo3 Coverage Results" MODIFIED="1796123853434" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit2" />
+    <SUITE FILE_PATH="coverage/CS2627$TestingStrings.coverage" NAME="TestingStrings Coverage Results" MODIFIED="1794342653521" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit2" />
     <SUITE FILE_PATH="coverage/CS2627$randomNums.coverage" NAME="randomNums Coverage Results" MODIFIED="1790855809239" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit1" />
     <SUITE FILE_PATH="coverage/CS2627$Extra8.coverage" NAME="Extra8 Coverage Results" MODIFIED="1790592146157" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit1" />
+    <SUITE FILE_PATH="coverage/CS2627$Division.coverage" NAME="Division Coverage Results" MODIFIED="1790854725414" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit1" />
+    <SUITE FILE_PATH="coverage/CS2627$Digits.coverage" NAME="Digits Coverage Results" MODIFIED="1793363828878" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit2" />
+    <SUITE FILE_PATH="coverage/CS2627$HalfofEvens.coverage" NAME="HalfofEvens Coverage Results" MODIFIED="1790756537617" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit1" />
+    <SUITE FILE_PATH="coverage/CS2627$Monogram.coverage" NAME="Monogram Coverage Results" MODIFIED="1790250963456" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit1" />
+    <SUITE FILE_PATH="coverage/CS2627$YouDo6.coverage" NAME="YouDo6 Coverage Results" MODIFIED="1793705742729" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit2" />
+    <SUITE FILE_PATH="coverage/CS2627$YouDo20.coverage" NAME="YouDo20 Coverage Results" MODIFIED="1794474366596" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit2" />
+    <SUITE FILE_PATH="coverage/CS2627$Greeting.coverage" NAME="Greeting Coverage Results" MODIFIED="1796734942848" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit3" />
     <SUITE FILE_PATH="coverage/CS2627$Wedo4.coverage" NAME="Wedo4 Coverage Results" MODIFIED="1790593318410" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit1" />
     <SUITE FILE_PATH="coverage/CS2627$testing.coverage" NAME="testing Coverage Results" MODIFIED="1789028101064" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/CS2627$Division.coverage" NAME="Division Coverage Results" MODIFIED="1790854725414" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit1" />
-    <SUITE FILE_PATH="coverage/CS2627$HalfofEvens.coverage" NAME="HalfofEvens Coverage Results" MODIFIED="1790756537617" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit1" />
+    <SUITE FILE_PATH="coverage/CS2627$MaximumInList.coverage" NAME="MaximumInList Coverage Results" MODIFIED="1794474788868" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit2" />
     <SUITE FILE_PATH="coverage/CS2627$GraphicsTest.coverage" NAME="GraphicsTest Coverage Results" MODIFIED="1793045311202" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit1" />
+    <SUITE FILE_PATH="coverage/CS2627$YouDo9.coverage" NAME="YouDo9 Coverage Results" MODIFIED="1793869019276" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit2" />
+    <SUITE FILE_PATH="coverage/CS2627$Wedo5.coverage" NAME="Wedo5 Coverage Results" MODIFIED="1794473121906" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit2" />
     <SUITE FILE_PATH="coverage/CS2627$Wedo1.coverage" NAME="Wedo1 Coverage Results" MODIFIED="1793265230310" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Unit2" />
   </component>
 </project>
